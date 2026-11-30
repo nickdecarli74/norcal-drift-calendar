@@ -398,6 +398,15 @@ UID:mhc-2026-09-05@driftwestnet.com
 URL:https://mhcircuit.com/event/drift-night-14/
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Promoter: Chaser Motorsports\nLocation: Apple Valley Speedway\nRegistration / Info: https://www.instagram.com/chasermotorsports/\n\nChaser Motorsports at Apple Valley Speedway\, presented by @santana0_o and @chasermotorsports. Main Track and Skid Pad. $90 driver\, $15 gate\, 40 driver cap. Driver meeting at 9am. First event of the new year.
+DTEND:20270220T170000Z
+LOCATION:Apple Valley Speedway
+DTSTART:20270220T080000Z
+SUMMARY:Chaser Motorsports - Chaser Motorsports
+UID:av-2027-02-20@driftwestnet.com
+URL:https://www.instagram.com/chasermotorsports/
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Promoter: Apple Valley Speedway\nLocation: Main Track\nRegistration / Info: https://applevalleyspeedway.com/calendar/\n\nManually verified from Apple Valley Speedway's calendar.
 DTEND:20260718T170000Z
 LOCATION:Main Track

@@ -1780,6 +1780,19 @@ events:
   notes: Love Bug Bash on the Thunderhill Big Pad, presented by Part Reapers x Sugar
     Rush. $175 driver entry. Ladies-focused format - women drivers each get one male
     plus one, and all drivers can drive all day. Questions by DM to @veronisaurousrex.
+- id: av-2027-02-20
+  addedAt: '2026-11-30T23:01:26+00:00'
+  locked: true
+  title: Chaser Motorsports
+  promoter: Chaser Motorsports
+  start: 2027-02-20 08:00
+  end: 2027-02-20 17:00
+  location: Apple Valley Speedway
+  url: https://www.instagram.com/chasermotorsports/
+  registerUrl: https://www.instagram.com/chasermotorsports/
+  notes: Chaser Motorsports at Apple Valley Speedway, presented by @santana0_o and
+    @chasermotorsports. Main Track and Skid Pad. $90 driver, $15 gate, 40 driver
+    cap. Driver meeting at 9am. First event of the new year.
 - id: vgd-2027-02-27
   addedAt: '2026-11-24T01:08:00+00:00'
   locked: true
