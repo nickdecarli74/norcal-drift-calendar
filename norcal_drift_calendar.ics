@@ -281,11 +281,11 @@ UID:ldc-2026-09-26@driftwestnet.com
 URL:https://www.instagram.com/thelionsdencorporation/
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Apple Valley Speedway\nLocation: Main & Skid\nRegistration / Info: https://applevalleyspeedway.com/calendar/\n\nManually verified from Apple Valley Speedway's calendar.
+DESCRIPTION:Promoter: Three's Racing\nLocation: Main & Skid\nRegistration / Info: https://applevalleyspeedway.com/calendar/\n\nManually verified from Apple Valley Speedway's calendar.
 DTEND:20261219T170000Z
 LOCATION:Main & Skid
 DTSTART:20261219T080000Z
-SUMMARY:Apple Valley Speedway - Three's Racing Drift Day
+SUMMARY:Three's Racing - Three's Racing Drift Day
 UID:av-2026-12-19@driftwestnet.com
 URL:https://applevalleyspeedway.com/calendar/
 END:VEVENT
@@ -542,11 +542,11 @@ UID:rfr-2026-10-24@driftwestnet.com
 URL:https://renofernleyraceway.com/
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Apple Valley Speedway\nLocation: Main Track\nRegistration / Info: http://www.udc.news/\n\nManually verified from Apple Valley Speedway's calendar.
+DESCRIPTION:Promoter: Mayhem Motor Club x UDC\nLocation: Main Track\nRegistration / Info: http://www.udc.news/\n\nManually verified from Apple Valley Speedway's calendar.
 DTEND:20270101T170000Z
 LOCATION:Main Track
 DTSTART:20270101T080000Z
-SUMMARY:Apple Valley Speedway - Hayden's Birthday / New Years Bash - Day 2
+SUMMARY:Mayhem Motor Club x UDC - Hayden's Birthday / New Years Bash - Day 2
 UID:av-2027-01-01@driftwestnet.com
 URL:http://www.udc.news/
 END:VEVENT
@@ -937,20 +937,20 @@ UID:ed-2026-10-24@driftwestnet.com
 URL:https://evergreenspeedway.com/events/october-24th-halloween-open-drift-drift-games/
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Apple Valley Speedway\nLocation: Main Track\nRegistration / Info: https://applevalleyspeedway.com/calendar/\n\nManually verified from Apple Valley Speedway's calendar.
+DESCRIPTION:Promoter: Section 8 Drifting\nLocation: Main Track\nRegistration / Info: https://applevalleyspeedway.com/calendar/\n\nManually verified from Apple Valley Speedway's calendar.
 DTEND:20261206T170000Z
 LOCATION:Main Track
 DTSTART:20261206T080000Z
-SUMMARY:Apple Valley Speedway - Section 8 Drifting Invitational - Day 2
+SUMMARY:Section 8 Drifting - Section 8 Drifting Invitational - Day 2
 UID:av-2026-12-06@driftwestnet.com
 URL:https://applevalleyspeedway.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Firebird Motorsports Park\nLocation: Firebird Motorsports Park\nRegistration / Info: https://gofastent.com/event-schedule\n\nManually added by the site owner.
+DESCRIPTION:Promoter: GoFast Entertainment\nLocation: Firebird Motorsports Park\nRegistration / Info: https://gofastent.com/event-schedule\n\nManually added by the site owner.
 DTEND:20261219T170000Z
 LOCATION:Firebird Motorsports Park
 DTSTART:20261219T080000Z
-SUMMARY:Firebird Motorsports Park - Winter Drift
+SUMMARY:GoFast Entertainment - Winter Drift
 UID:fmp-2026-12-19@driftwestnet.com
 URL:https://gofastent.com/event-schedule
 END:VEVENT
@@ -1467,11 +1467,11 @@ UID:fifo-2026-09-18@driftwestnet.com
 URL:https://fastinfastouttrackdays.com/pages/upcoming-events
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Apple Valley Speedway\nLocation: Main & Skid\nRegistration / Info: https://www.flavorexpress.co/\n\nPresented by Cars N Anime and Flavor Express. Drivers $80. Toy drive - donate for the holidays. Manually verified from Apple Valley Speedway's calendar.
+DESCRIPTION:Promoter: Cars N' Anime x Flavor Express\nLocation: Main & Skid\nRegistration / Info: https://www.flavorexpress.co/\n\nPresented by Cars N Anime and Flavor Express. Drivers $80. Toy drive - donate for the holidays. Manually verified from Apple Valley Speedway's calendar.
 DTEND:20261212T170000Z
 LOCATION:Main & Skid
 DTSTART:20261212T090000Z
-SUMMARY:Apple Valley Speedway - Winter Charity Drift Festival
+SUMMARY:Cars N' Anime x Flavor Express - Winter Charity Drift Festival
 UID:av-2026-12-12@driftwestnet.com
 URL:https://www.flavorexpress.co/
 END:VEVENT
@@ -1485,20 +1485,20 @@ UID:ddsl-2026-08-15@driftwestnet.com
 URL:https://www.desertdriftstreetleague.com
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Apple Valley Speedway\nLocation: Main Track\nRegistration / Info: http://www.udc.news/\n\nManually verified from Apple Valley Speedway's calendar.
+DESCRIPTION:Promoter: Mayhem Motor Club x UDC\nLocation: Main Track\nRegistration / Info: http://www.udc.news/\n\nManually verified from Apple Valley Speedway's calendar.
 DTEND:20261231T170000Z
 LOCATION:Main Track
 DTSTART:20261231T080000Z
-SUMMARY:Apple Valley Speedway - Hayden's Birthday / New Years Bash
+SUMMARY:Mayhem Motor Club x UDC - Hayden's Birthday / New Years Bash
 UID:av-2026-12-31@driftwestnet.com
 URL:http://www.udc.news/
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Apple Valley Speedway\nLocation: Main Track\nRegistration / Info: https://applevalleyspeedway.com/calendar/\n\nManually verified from Apple Valley Speedway's calendar.
+DESCRIPTION:Promoter: Section 8 Drifting\nLocation: Main Track\nRegistration / Info: https://applevalleyspeedway.com/calendar/\n\nManually verified from Apple Valley Speedway's calendar.
 DTEND:20261205T170000Z
 LOCATION:Main Track
 DTSTART:20261205T080000Z
-SUMMARY:Apple Valley Speedway - Section 8 Drifting Invitational
+SUMMARY:Section 8 Drifting - Section 8 Drifting Invitational
 UID:av-2026-12-05@driftwestnet.com
 URL:https://applevalleyspeedway.com/calendar/
 END:VEVENT
