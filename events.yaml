@@ -1574,22 +1574,35 @@ events:
   addedAt: '2026-07-31T15:20:00+00:00'
   title: Hayden's Birthday / New Years Bash
   promoter: Mayhem Motor Club x UDC
-  start: 2026-12-31 08:00
-  end: 2026-12-31 17:00
+  start: 2026-12-31 14:00
+  end: 2027-01-01 02:00
   locked: true
   location: Main Track
-  url: http://www.udc.news/
-  notes: Manually verified from Apple Valley Speedway's calendar.
+  url: https://udc.news/
+  registerUrl: https://udc.news/
+  notes: UDC presents Mayhem Motor Club Drift Into The New Year. Day 1 of 3 at Apple Valley Speedway, 20455 Central Rd. Open Track and Ride Alongs 2pm-2am. Driver and media applications at udc.news.
 - id: av-2027-01-01
   addedAt: '2026-07-31T15:25:00+00:00'
   title: Hayden's Birthday / New Years Bash - Day 2
   promoter: Mayhem Motor Club x UDC
-  start: 2027-01-01 08:00
-  end: 2027-01-01 17:00
+  start: 2027-01-01 10:00
+  end: 2027-01-01 21:00
   locked: true
   location: Main Track
-  url: http://www.udc.news/
-  notes: Manually verified from Apple Valley Speedway's calendar.
+  url: https://udc.news/
+  registerUrl: https://udc.news/
+  notes: UDC presents Mayhem Motor Club Drift Into The New Year. Day 2 of 3 at Apple Valley Speedway, 20455 Central Rd. Open Track, Ride Alongs and 265 Practice, 10am-9pm. Driver and media applications at udc.news.
+- id: av-2027-01-02
+  addedAt: '2026-12-10T01:47:38+00:00'
+  title: Hayden's Birthday / New Years Bash - Day 3
+  promoter: Mayhem Motor Club x UDC
+  start: 2027-01-02 10:00
+  end: 2027-01-02 21:00
+  locked: true
+  location: Main Track
+  url: https://udc.news/
+  registerUrl: https://udc.news/
+  notes: UDC presents Mayhem Motor Club Drift Into The New Year. Day 3 of 3 at Apple Valley Speedway, 20455 Central Rd. Open Track, Ride Alongs and 265 Main Event, 10am-9pm. Driver and media applications at udc.news.
 - id: mhc-2027-01-03
   addedAt: '2026-08-03T00:50:00+00:00'
   title: Open Drift Day
