@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4Q0X3NY37Y"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4Q0X3NY37Y');
+  </script>
+  <title>Merch | DriftWest</title>
+  <meta name="description" content="DriftWest merch. More seat time. Coming soon.">
+  <link rel="canonical" href="https://driftwest.net/merch.html">
+  <meta property="og:title" content="Merch | DriftWest">
+  <meta property="og:description" content="DriftWest merch. More seat time. Coming soon.">
+  <meta property="og:url" content="https://driftwest.net/merch.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DriftWest">
+  <meta property="og:image" content="https://driftwest.net/assets/driftwest-3d-opengraph.jpg">
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=55">
+  <style>
+    .merch-wrap{max-width:1180px;margin:0 auto;padding:28px 20px 70px}
+    .merch-kicker{color:#e10600;font-weight:900;letter-spacing:.22em;font-size:15px}
+    .merch-title{font-size:clamp(64px,13vw,150px);line-height:.86;font-weight:900;font-style:italic;text-transform:uppercase;margin:8px 0 10px}
+    .merch-title .accent{color:#e10600}
+    .merch-sub{font-size:clamp(22px,3.4vw,34px);font-weight:700;text-transform:uppercase;letter-spacing:.04em;opacity:.92}
+    .merch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:42px}
+    .merch-card{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);border-radius:18px;overflow:hidden}
+    .merch-card-art{aspect-ratio:4/5;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,rgba(225,6,0,.28),transparent 55%),#111;text-align:center;padding:24px}
+    .merch-card-art .big{font-size:52px;line-height:.9;font-weight:900;font-style:italic;text-transform:uppercase}
+    .merch-card-art .small{margin-top:12px;letter-spacing:.24em;font-weight:800;color:#e10600}
+    .merch-card-body{padding:18px}
+    .merch-card-name{font-size:28px;font-weight:900;text-transform:uppercase;line-height:1}
+    .merch-card-meta{margin-top:6px;opacity:.75;font-size:18px;font-weight:600}
+    .merch-soon{display:inline-block;margin-top:16px;border:1px solid #e10600;color:#fff;padding:8px 14px;border-radius:999px;font-weight:900;letter-spacing:.14em;font-size:14px}
+    .merch-note{margin-top:34px;opacity:.72;font-size:19px;font-weight:600;max-width:760px}
+  </style>
+</head>
+<body>
+<section class="hero media-hero">
+  <nav class="nav">
+    <a href="index.html"><img class="nav-logo" src="assets/driftwest-3d-favicon-r1.webp" alt="DriftWest"></a>
+    <div class="nav-links">
+      <a href="index.html#events">EVENTS</a>
+      <a href="index.html#calendar">CALENDAR</a>
+      <a href="index.html#media">MEDIA</a>
+      <a href="contributors.html">CONTRIBUTORS</a>
+      <a href="merch.html" aria-current="page">MERCH</a>
+    </div>
+  </nav>
+
+  <main class="merch-wrap">
+    <div class="merch-kicker">DRIFTWEST MERCH</div>
+    <h1 class="merch-title">More<br><span class="accent">Seat Time.</span></h1>
+    <div class="merch-sub">Coming soon...</div>
+
+    <!-- Fourthwall Storefront API mounts here once products are finalized.
+         Config: set FOURTHWALL_STOREFRONT_TOKEN + shop domain in merch.js.
+         Checkout redirects to Fourthwall hosted checkout. -->
+    <div id="merch-products" aria-live="polite"></div>
+  </main>
+</section>
+<footer>
+  <div class="footer-desc">DriftWest is the West Coast drift calendar and media hub. Find every event, see who shot it, and get your photos and videos linked with full credit.</div>
+  <div>© DriftWest</div>
+</footer>
+<script src="merch.js?v=1"></script>
+</body>
+</html>
