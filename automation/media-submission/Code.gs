@@ -54,7 +54,7 @@
 const GITHUB_OWNER = "nickdecarli74";
 const GITHUB_REPO = "norcal-drift-calendar";
 const BASE_BRANCH = "main";
-const OWNER_EMAIL = "nickdecarli74@gmail.com";
+const OWNER_EMAIL = "driftwestnet@gmail.com";
 
 // Must match the exact question titles in the Google Form.
 const FIELD_NAME = "Name/Handle";
