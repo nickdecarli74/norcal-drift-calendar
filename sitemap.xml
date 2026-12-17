@@ -836,6 +836,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://driftwest.net/events/gll-2027-01-09/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://driftwest.net/events/av-2027-01-16/</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>weekly</changefreq>

@@ -29,6 +29,15 @@ UID:dc-2026-11-29@driftwestnet.com
 URL:https://driftcentral.com/registration
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Promoter: GoodLuckLeague\nLocation: Thunderhill Raceway Park\nRegistration / Info: https://www.goodluckleague.com\n\nGood Luck League's first event of 2027. Registration opens Friday\, Dec 18 at 12pm at goodluckleague.com. Hours TBD.
+DTEND:20270109T170000Z
+LOCATION:Thunderhill Raceway Park
+DTSTART:20270109T080000Z
+SUMMARY:GoodLuckLeague - GLL Practice Day
+UID:gll-2027-01-09@driftwestnet.com
+URL:https://www.goodluckleague.com
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Promoter: GRIDLIFE\nLocation: WeatherTech Raceway Laguna Seca\nRegistration / Info: https://www.tixr.com/groups/gridlife/events/gridlife-2026-gridlife-driver-registration-165652?sort=RECOMMENDED&COL=17635&A=L\n\nDay 2 of 3. Times are GRIDLIFE gate hours. Manually added by the site owner.
 DTEND:20260919T230000Z
 LOCATION:WeatherTech Raceway Laguna Seca
