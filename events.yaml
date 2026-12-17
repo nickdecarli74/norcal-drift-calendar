@@ -1658,6 +1658,18 @@ events:
     AND a Shasta Drift Club membership for the entire 2027 season. Overnight camping,
     food vendors, music, family friendly. Online registration opening soon - watch
     @shastadriftclub for details. Hours TBD / not yet confirmed.
+- id: gll-2027-01-09
+  addedAt: '2026-12-17T04:43:00+00:00'
+  locked: true
+  title: GLL Practice Day
+  promoter: GoodLuckLeague
+  start: 2027-01-09 08:00
+  end: 2027-01-09 17:00
+  location: Thunderhill Raceway Park
+  url: https://www.goodluckleague.com
+  registerUrl: https://www.goodluckleague.com
+  notes: Good Luck League's first event of 2027. Registration opens Friday, Dec 18
+    at 12pm at goodluckleague.com. Hours TBD.
 - id: ldc-2027-01-10
   addedAt: '2026-11-23T23:15:00+00:00'
   locked: true
@@ -1927,14 +1939,3 @@ events:
   notes: LS Fest West at Las Vegas Motor Speedway - three-day festival including the
     Drift Challenge, plus drag racing, autocross, car show and more. Hours TBD / not
     yet confirmed.
-- id: gll-2027-01-09
-  addedAt: '2026-12-17T04:43:00+00:00'
-  locked: true
-  title: GLL Practice Day
-  promoter: GoodLuckLeague
-  start: 2027-01-09 08:00
-  end: 2027-01-09 17:00
-  location: Thunderhill Raceway Park
-  url: https://www.goodluckleague.com
-  registerUrl: https://www.goodluckleague.com
-  notes: Good Luck League's first event of 2027. Registration opens Friday, Dec 18 at 12pm at goodluckleague.com. Hours TBD.
