@@ -452,6 +452,15 @@ UID:gll-2026-11-28@driftwestnet.com
 URL:https://www.goodluckleague.com/schedule
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Promoter: @rhd.s13.187\nLocation: Apple Valley Speedway\nRegistration / Info: https://www.instagram.com/rhd.s13.187/\n\nRHD presents. Main track + skid pad\, 20455 Central Rd\, Apple Valley\, CA. Presale driver tickets $115\, $130 after presale\, $15 gate entry. DM @rhd.s13.187 for tickets.
+DTEND:20270213T230000Z
+LOCATION:Apple Valley Speedway
+DTSTART:20270213T120000Z
+SUMMARY:@rhd.s13.187 - Hawt Boiz Drift Party
+UID:av-2027-02-13@driftwestnet.com
+URL:https://www.instagram.com/rhd.s13.187/
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Promoter: Spirit Peaks Raceway\nLocation: Spirit Peaks Raceway\nRegistration / Info: https://spiritpeaksraceway.com\n\nGates open 9AM\, track hot 11AM-4PM\, mandatory driver & media meeting 10:30AM. No pre-registration - tickets purchased at the gate. Spectators $15\, kids 15 and under free.
 DTEND:20261212T160000Z
 LOCATION:Spirit Peaks Raceway

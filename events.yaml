@@ -1939,3 +1939,14 @@ events:
   notes: LS Fest West at Las Vegas Motor Speedway - three-day festival including the
     Drift Challenge, plus drag racing, autocross, car show and more. Hours TBD / not
     yet confirmed.
+- id: av-2027-02-13
+  addedAt: '2026-12-17T18:24:00+00:00'
+  locked: true
+  title: Hawt Boiz Drift Party
+  promoter: '@rhd.s13.187'
+  start: 2027-02-13 12:00
+  end: 2027-02-13 23:00
+  location: Apple Valley Speedway
+  url: https://www.instagram.com/rhd.s13.187/
+  registerUrl: https://www.instagram.com/rhd.s13.187/
+  notes: RHD presents. Main track + skid pad, 20455 Central Rd, Apple Valley, CA. Presale driver tickets $115, $130 after presale, $15 gate entry. DM @rhd.s13.187 for tickets.
