@@ -434,13 +434,13 @@ UID:fmp-2027-02-07@driftwestnet.com
 URL:https://tickets.thefoat.com/ImportFaceOff/Info+%26+Tickets+Chandler%2C+AZ+IFO+2027/tickets/id-QDCtyIAFOfFq/
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Sugar Rush x Part Reapers\nLocation: Thunderhill Raceway Park\nRegistration / Info: https://www.instagram.com/veronisaurousrex/\n\nLove Bug Bash on the Thunderhill Big Pad\, presented by Part Reapers x Sugar Rush. $175 driver entry. Ladies-focused format - women drivers each get one male plus one\, and all drivers can drive all day. Questions by DM to @veronisaurousrex.
-DTEND:20270213T170000Z
-LOCATION:Thunderhill Raceway Park
-DTSTART:20270213T090000Z
-SUMMARY:Sugar Rush x Part Reapers - Love Bug Bash
+DESCRIPTION:Promoter: @rhd.s13.187\nLocation: Apple Valley Speedway\nRegistration / Info: https://www.instagram.com/rhd.s13.187/\n\nRHD presents. Main track + skid pad\, 20455 Central Rd\, Apple Valley\, CA. Presale driver tickets $115\, $130 after presale\, $15 gate entry. DM @rhd.s13.187 for tickets.
+DTEND:20270213T230000Z
+LOCATION:Apple Valley Speedway
+DTSTART:20270213T120000Z
+SUMMARY:@rhd.s13.187 - Hawt Boiz Drift Party
 UID:av-2027-02-13@driftwestnet.com
-URL:https://www.instagram.com/veronisaurousrex/
+URL:https://www.instagram.com/rhd.s13.187/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Promoter: GoodLuckLeague\nLocation: Thunderhill Raceway Park\nRegistration / Info: https://www.goodluckleague.com/schedule\n\nManually added by the site owner. Gates open 7am\, qualifying 10:00am-12:30pm\, Top 16 announced 12:30pm\, competition 1:15-3:00pm\, open runs until 5pm. Spectators FREE. $25 tire service. Verified Nov 27\, 2026 from the @goodluckleague carousel (Nov 26\, 2026).
@@ -450,15 +450,6 @@ DTSTART:20261128T080000Z
 SUMMARY:GoodLuckLeague - Battle Comp
 UID:gll-2026-11-28@driftwestnet.com
 URL:https://www.goodluckleague.com/schedule
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Promoter: @rhd.s13.187\nLocation: Apple Valley Speedway\nRegistration / Info: https://www.instagram.com/rhd.s13.187/\n\nRHD presents. Main track + skid pad\, 20455 Central Rd\, Apple Valley\, CA. Presale driver tickets $115\, $130 after presale\, $15 gate entry. DM @rhd.s13.187 for tickets.
-DTEND:20270213T230000Z
-LOCATION:Apple Valley Speedway
-DTSTART:20270213T120000Z
-SUMMARY:@rhd.s13.187 - Hawt Boiz Drift Party
-UID:av-2027-02-13@driftwestnet.com
-URL:https://www.instagram.com/rhd.s13.187/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Promoter: Spirit Peaks Raceway\nLocation: Spirit Peaks Raceway\nRegistration / Info: https://spiritpeaksraceway.com\n\nGates open 9AM\, track hot 11AM-4PM\, mandatory driver & media meeting 10:30AM. No pre-registration - tickets purchased at the gate. Spectators $15\, kids 15 and under free.
