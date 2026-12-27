@@ -1675,13 +1675,13 @@
   },
   {
     "id": "spr-2026-12-27",
-    "title": "Open Drift Christmas Giveback",
+    "title": "Driftmas Open Drift",
     "promoter": "Spirit Peaks Raceway",
     "start": "2026-12-27 09:00",
     "end": "2026-12-27 16:00",
     "location": "Spirit Peaks Raceway",
     "url": "https://spiritpeaksraceway.com",
-    "notes": "Gates open 9AM, track hot 11AM-4PM, mandatory driver & media meeting 10:30AM. No pre-registration - tickets purchased at the gate. Spectators $15, kids 15 and under free.",
+    "notes": "Gates open 9AM, mandatory driver & media meeting 10:30AM, track hot 11AM-4PM. Drivers $100, spectators $15, kids under 16 free. No pre-registration, all tickets at the gate. Food truck and tire service available. Attend with 6+ 2026 tech stickers and receive a free 2027 driver pass (must claim at this event). Media applications through Driftables, link in @spirit.peaks.raceway bio.",
     "addedAt": "2026-11-03T17:57:00+00:00"
   },
   {
@@ -1900,6 +1900,18 @@
     "addedAt": "2026-08-03T00:55:00+00:00"
   },
   {
+    "id": "pr-2027-02-13",
+    "title": "Love Bug Bash",
+    "promoter": "Part Reapers x Sugar Rush",
+    "start": "2027-02-13 09:00",
+    "end": "2027-02-13 17:00",
+    "location": "Thunderhill Raceway Park",
+    "url": "https://www.instagram.com/p/DhVxTcbKcSk/",
+    "notes": "Part Reapers x Sugar Rush presents Love Bug Bash at Thunderhill Raceway Big Pad, Willows, CA. Sadie Hawkins rules - ladies drive, bring a male plus-1 love bug companion. Driver fee $175, 9AM-5PM. DM @veronisaurousrex or @partreapers on Instagram to get a spot. Spectator price not listed on flyer.",
+    "registerUrl": "https://www.instagram.com/veronisaurousrex/",
+    "addedAt": "2026-12-27T01:13:08+00:00"
+  },
+  {
     "id": "av-2027-02-13",
     "title": "Hawt Boiz Drift Party",
     "promoter": "@rhd.s13.187",
@@ -1922,6 +1934,18 @@
     "notes": "Chaser Motorsports at Apple Valley Speedway, presented by @santana0_o and @chasermotorsports. Main Track and Skid Pad. $90 driver, $15 gate, 40 driver cap. Driver meeting at 9am. First event of the new year.",
     "registerUrl": "https://www.instagram.com/chasermotorsports/",
     "addedAt": "2026-11-30T23:01:26+00:00"
+  },
+  {
+    "id": "cc-2027-02-20",
+    "title": "Team Tandems",
+    "promoter": "Cursed Chassis",
+    "start": "2027-02-20 08:30",
+    "end": "2027-02-20 17:00",
+    "location": "Thunderhill Raceway Park",
+    "url": "https://www.instagram.com/ouija_boi/",
+    "notes": "Cursed Chassis presents Team Tandems at Thunderhill Raceway, both skid pads - big pad comp, small pad open to anyone. Team tandems on the big pad, 3-5 members per team, $600 collective per team. Every team member auto-entered in the raffle, must run comp. Well-known unbiased judges. Schedule - 8:30AM drivers meeting, 9AM track hot/practice, 12PM comp drivers meeting, 12:30PM tandem comp, awards when complete, 5PM track cold. Small pad $80 for non-comp runners. Prizes - 1st $1,200 cash, 2nd team alignment by J Spec, 3rd cargallery.store sponsored interior mods for each member, raffle for a sponsored Flock digital gauge. Media and tire service confirmed. Layout uses 2/3 of the big pad - red boxes start/end of judged section, yellow boxes outer zones, yellow dots touch and go. No team but want to compete? Contact the Cursed Chassis team on Instagram - @_caitlynbates_, @ouija_boi, @unknownslider, @suicideslider666. Spectator price not listed on flyer.",
+    "registerUrl": "https://www.instagram.com/ouija_boi/",
+    "addedAt": "2026-12-23T20:10:24+00:00"
   },
   {
     "id": "vgd-2027-02-27",
