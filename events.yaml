@@ -1806,6 +1806,20 @@ events:
   location: Musselman Honda Circuit
   url: https://mhcircuit.com/event/open-drift-day-10/
   notes: Auto-imported from Musselman Honda Circuit's calendar.
+- id: pr-2027-02-13
+  addedAt: '2026-12-27T01:13:08+00:00'
+  locked: true
+  title: Love Bug Bash
+  promoter: Part Reapers x Sugar Rush
+  start: 2027-02-13 09:00
+  end: 2027-02-13 17:00
+  location: Thunderhill Raceway Park
+  url: https://www.instagram.com/p/DhVxTcbKcSk/
+  registerUrl: https://www.instagram.com/veronisaurousrex/
+  notes: Part Reapers x Sugar Rush presents Love Bug Bash at Thunderhill Raceway
+    Big Pad, Willows, CA. Sadie Hawkins rules - ladies drive, bring a male plus-1
+    love bug companion. Driver fee $175, 9AM-5PM. DM @veronisaurousrex or
+    @partreapers on Instagram to get a spot. Spectator price not listed on flyer.
 - id: av-2027-02-13
   addedAt: '2026-12-17T18:24:00+00:00'
   locked: true
