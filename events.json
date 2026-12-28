@@ -1983,6 +1983,17 @@
     "addedAt": "2026-11-24T01:08:00+00:00"
   },
   {
+    "id": "rfr-2027-03-20",
+    "title": "Reno-Fernley Drift Weekend",
+    "promoter": "Reno Fernley Raceway",
+    "start": "2027-03-20 09:00",
+    "end": "2027-03-21 17:00",
+    "location": "Reno Fernley Raceway",
+    "url": "https://renofernleyraceway.com/",
+    "notes": "Two-day drift weekend at Reno Fernley Raceway, Fernley, NV, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.",
+    "addedAt": "2026-12-28T05:16:18+00:00"
+  },
+  {
     "id": "vgd-2027-03-27",
     "title": "Spirit of the Streets",
     "promoter": "VegasDrift",
@@ -2029,6 +2040,17 @@
     "addedAt": "2026-08-03T01:05:00+00:00"
   },
   {
+    "id": "rfr-2027-04-17",
+    "title": "Reno-Fernley Drift Weekend",
+    "promoter": "Reno Fernley Raceway",
+    "start": "2027-04-17 09:00",
+    "end": "2027-04-18 17:00",
+    "location": "Reno Fernley Raceway",
+    "url": "https://renofernleyraceway.com/",
+    "notes": "Two-day drift weekend at Reno Fernley Raceway, Fernley, NV, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.",
+    "addedAt": "2026-12-28T05:16:18+00:00"
+  },
+  {
     "id": "vgd-2027-04-18",
     "title": "MATS x Vegas Drift",
     "promoter": "VegasDrift",
@@ -2051,5 +2073,82 @@
     "notes": "LS Fest West at Las Vegas Motor Speedway - three-day festival including the Drift Challenge, plus drag racing, autocross, car show and more. Hours TBD / not yet confirmed.",
     "registerUrl": "https://www.lsfest.com/",
     "addedAt": "2026-11-24T01:08:00+00:00"
+  },
+  {
+    "id": "rfr-2027-05-22",
+    "title": "Reno-Fernley Drift Weekend",
+    "promoter": "Reno Fernley Raceway",
+    "start": "2027-05-22 09:00",
+    "end": "2027-05-23 17:00",
+    "location": "Reno Fernley Raceway",
+    "url": "https://renofernleyraceway.com/",
+    "notes": "Two-day drift weekend at Reno Fernley Raceway, Fernley, NV, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.",
+    "addedAt": "2026-12-28T05:16:18+00:00"
+  },
+  {
+    "id": "rfr-2027-06-26",
+    "title": "Reno-Fernley Drift Day",
+    "promoter": "Reno Fernley Raceway",
+    "start": "2027-06-26 09:00",
+    "end": "2027-06-26 17:00",
+    "location": "Reno Fernley Raceway",
+    "url": "https://renofernleyraceway.com/",
+    "notes": "Drift day at Reno Fernley Raceway, Fernley, NV, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.",
+    "addedAt": "2026-12-28T05:16:18+00:00"
+  },
+  {
+    "id": "rfr-2027-07-24",
+    "title": "Reno-Fernley Drift Day",
+    "promoter": "Reno Fernley Raceway",
+    "start": "2027-07-24 09:00",
+    "end": "2027-07-24 17:00",
+    "location": "Reno Fernley Raceway",
+    "url": "https://renofernleyraceway.com/",
+    "notes": "Drift day at Reno Fernley Raceway, Fernley, NV, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.",
+    "addedAt": "2026-12-28T05:16:18+00:00"
+  },
+  {
+    "id": "rfr-2027-08-21",
+    "title": "Reno-Fernley Drift Day",
+    "promoter": "Reno Fernley Raceway",
+    "start": "2027-08-21 09:00",
+    "end": "2027-08-21 17:00",
+    "location": "Reno Fernley Raceway",
+    "url": "https://renofernleyraceway.com/",
+    "notes": "Drift day at Reno Fernley Raceway, Fernley, NV, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.",
+    "addedAt": "2026-12-28T05:16:18+00:00"
+  },
+  {
+    "id": "rfr-2027-09-19",
+    "title": "Reno-Fernley Drift Day",
+    "promoter": "Reno Fernley Raceway",
+    "start": "2027-09-19 09:00",
+    "end": "2027-09-19 17:00",
+    "location": "Reno Fernley Raceway",
+    "url": "https://renofernleyraceway.com/",
+    "notes": "Drift day at Reno Fernley Raceway, Fernley, NV, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.",
+    "addedAt": "2026-12-28T05:16:18+00:00"
+  },
+  {
+    "id": "rfr-2027-10-23",
+    "title": "Reno-Fernley Drift Weekend",
+    "promoter": "Reno Fernley Raceway",
+    "start": "2027-10-23 09:00",
+    "end": "2027-10-24 17:00",
+    "location": "Reno Fernley Raceway",
+    "url": "https://renofernleyraceway.com/",
+    "notes": "Two-day drift weekend at Reno Fernley Raceway, Fernley, NV, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.",
+    "addedAt": "2026-12-28T05:16:18+00:00"
+  },
+  {
+    "id": "rfr-2027-11-14",
+    "title": "Reno-Fernley Drift Day",
+    "promoter": "Reno Fernley Raceway",
+    "start": "2027-11-14 09:00",
+    "end": "2027-11-14 17:00",
+    "location": "Reno Fernley Raceway",
+    "url": "https://renofernleyraceway.com/",
+    "notes": "Drift day at Reno Fernley Raceway, Fernley, NV, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.",
+    "addedAt": "2026-12-28T05:16:18+00:00"
   }
 ]

@@ -236,6 +236,15 @@ UID:spr-2026-12-27@driftwestnet.com
 URL:https://spiritpeaksraceway.com
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Promoter: Reno Fernley Raceway\nLocation: Reno Fernley Raceway\nRegistration / Info: https://renofernleyraceway.com/\n\nDrift day at Reno Fernley Raceway\, Fernley\, NV\, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.
+DTEND:20271114T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20271114T090000Z
+SUMMARY:Reno Fernley Raceway - Reno-Fernley Drift Day
+UID:rfr-2027-11-14@driftwestnet.com
+URL:https://renofernleyraceway.com/
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Promoter: MAZDAFAST\nLocation: Apple Valley Speedway\nRegistration / Info: https://www.instagram.com/sourmotorsports/\n\nPrivate drift and grip track day hosted by MAZDAFAST at Apple Valley Speedway - main track and skid pad\, all day. 30 driver limit\, $105 driver entry\, spectators free. Lunch included for drivers\, provided on site by @theburgergame. Message @sourmotorsports for the RSVP link to reserve a spot. Hours TBD / not yet confirmed.
 DTEND:20270130T170000Z
 LOCATION:Apple Valley Speedway
@@ -704,6 +713,15 @@ UID:cc-2027-02-20@driftwestnet.com
 URL:https://www.instagram.com/ouija_boi/
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Promoter: Reno Fernley Raceway\nLocation: Reno Fernley Raceway\nRegistration / Info: https://renofernleyraceway.com/\n\nTwo-day drift weekend at Reno Fernley Raceway\, Fernley\, NV\, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.
+DTEND:20271024T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20271023T090000Z
+SUMMARY:Reno Fernley Raceway - Reno-Fernley Drift Weekend
+UID:rfr-2027-10-23@driftwestnet.com
+URL:https://renofernleyraceway.com/
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Promoter: Drift Central\nLocation: Salinas Municipal Airport\nRegistration / Info: https://driftcentral.com/registration\n\nAuto-imported from Drift Central schedule.
 DTEND:20261011T170000Z
 LOCATION:Salinas Municipal Airport
@@ -738,6 +756,15 @@ DTSTART:20261129T090000Z
 SUMMARY:Spirit Peaks Raceway - Thanksskidding
 UID:spr-2026-11-29@driftwestnet.com
 URL:https://www.instagram.com/p/DgDqXCnTeMn/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Promoter: Reno Fernley Raceway\nLocation: Reno Fernley Raceway\nRegistration / Info: https://renofernleyraceway.com/\n\nTwo-day drift weekend at Reno Fernley Raceway\, Fernley\, NV\, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.
+DTEND:20270321T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20270320T090000Z
+SUMMARY:Reno Fernley Raceway - Reno-Fernley Drift Weekend
+UID:rfr-2027-03-20@driftwestnet.com
+URL:https://renofernleyraceway.com/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Promoter: fxdwld\nLocation: Affinity Circuit\nRegistration / Info: https://www.instagram.com/fxdwld/\n\nDay 2 of 2. DM @fxdwld on Instagram to lock in a driver spot. Manually added by the site owner.
@@ -836,6 +863,15 @@ DTSTART:20261227T080000Z
 SUMMARY:SuperD - SuperD NYE
 UID:sd-2026-12-27@driftwestnet.com
 URL:https://super-d.net/pages/schedule
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Promoter: Reno Fernley Raceway\nLocation: Reno Fernley Raceway\nRegistration / Info: https://renofernleyraceway.com/\n\nTwo-day drift weekend at Reno Fernley Raceway\, Fernley\, NV\, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.
+DTEND:20270523T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20270522T090000Z
+SUMMARY:Reno Fernley Raceway - Reno-Fernley Drift Weekend
+UID:rfr-2027-05-22@driftwestnet.com
+URL:https://renofernleyraceway.com/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Promoter: Apple Valley Speedway\nLocation: Main & Skid\nRegistration / Info: https://applevalleyspeedway.com/calendar/\n\nManually verified from Apple Valley Speedway's calendar.
@@ -980,6 +1016,15 @@ DTSTART:20261219T080000Z
 SUMMARY:GoFast Entertainment - Winter Drift
 UID:fmp-2026-12-19@driftwestnet.com
 URL:https://gofastent.com/event-schedule
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Promoter: Reno Fernley Raceway\nLocation: Reno Fernley Raceway\nRegistration / Info: https://renofernleyraceway.com/\n\nDrift day at Reno Fernley Raceway\, Fernley\, NV\, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.
+DTEND:20270724T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20270724T090000Z
+SUMMARY:Reno Fernley Raceway - Reno-Fernley Drift Day
+UID:rfr-2027-07-24@driftwestnet.com
+URL:https://renofernleyraceway.com/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Promoter: Drift Evolution\nLocation: Affinity Circuit\nRegistration / Info: https://driftevolution.trackrabbit.com/\n\n2-day event. Manually added by the site owner.
@@ -1180,6 +1225,15 @@ UID:bdr-2026-11-28@driftwestnet.com
 URL:https://www.instagram.com/jt_cant_drift
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Promoter: Reno Fernley Raceway\nLocation: Reno Fernley Raceway\nRegistration / Info: https://renofernleyraceway.com/\n\nDrift day at Reno Fernley Raceway\, Fernley\, NV\, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.
+DTEND:20270919T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20270919T090000Z
+SUMMARY:Reno Fernley Raceway - Reno-Fernley Drift Day
+UID:rfr-2027-09-19@driftwestnet.com
+URL:https://renofernleyraceway.com/
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Promoter: RaceWorz\nLocation: Sonoma Raceway\nRegistration / Info: https://raceworzusa.com\n\n2-day event. Manually added by the site owner.
 DTEND:20260614T170000Z
 LOCATION:Sonoma Raceway
@@ -1196,6 +1250,15 @@ DTSTART:20260729T080000Z
 SUMMARY:Apple Valley Speedway - Drift School USA
 UID:av-2026-07-29@driftwestnet.com
 URL:https://applevalleyspeedway.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Promoter: Reno Fernley Raceway\nLocation: Reno Fernley Raceway\nRegistration / Info: https://renofernleyraceway.com/\n\nDrift day at Reno Fernley Raceway\, Fernley\, NV\, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.
+DTEND:20270821T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20270821T090000Z
+SUMMARY:Reno Fernley Raceway - Reno-Fernley Drift Day
+UID:rfr-2027-08-21@driftwestnet.com
+URL:https://renofernleyraceway.com/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Promoter: bywheaty\nLocation: Thunderhill Raceway Park\nRegistration / Info: https://www.instagram.com/p/DfqGhb4jy6p/\n\nThunderhill Big Skid Pad. Wheaty & Friends volume 4 (WAF4)\, hosted by @bywheaty. Tire service on site by GARAGE16\, $30 per tire with disposal. Snacks and drinks/water provided at the booth. Driver list still being sorted out - drivers will be DM'd personally for payment\; no entry fee published. Event media by @01.ph0tos. Hours TBD / not yet confirmed.
@@ -1297,6 +1360,15 @@ UID:fe-2026-11-22@driftwestnet.com
 URL:https://hustlers-express.com/
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Promoter: Reno Fernley Raceway\nLocation: Reno Fernley Raceway\nRegistration / Info: https://renofernleyraceway.com/\n\nTwo-day drift weekend at Reno Fernley Raceway\, Fernley\, NV\, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.
+DTEND:20270418T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20270417T090000Z
+SUMMARY:Reno Fernley Raceway - Reno-Fernley Drift Weekend
+UID:rfr-2027-04-17@driftwestnet.com
+URL:https://renofernleyraceway.com/
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Promoter: Cali Kansai\nLocation: Thunderhill Raceway Park\nRegistration / Info: https://calikansai.com/products/ck7-driver-registration\n\nManually added by the site owner.
 DTEND:20260816T170000Z
 LOCATION:Thunderhill Raceway Park
@@ -1366,6 +1438,15 @@ DTSTART:20260912T080000Z
 SUMMARY:Drift Evolution - THUNDERDRIFT
 UID:de-2026-09-12@driftwestnet.com
 URL:https://driftevolution.trackrabbit.com/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Promoter: Reno Fernley Raceway\nLocation: Reno Fernley Raceway\nRegistration / Info: https://renofernleyraceway.com/\n\nDrift day at Reno Fernley Raceway\, Fernley\, NV\, from the track's 2027 drift schedule. Dates subject to change. Hours TBD / not yet confirmed. Driver and spectator prices not listed on the schedule flyer.
+DTEND:20270626T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20270626T090000Z
+SUMMARY:Reno Fernley Raceway - Reno-Fernley Drift Day
+UID:rfr-2027-06-26@driftwestnet.com
+URL:https://renofernleyraceway.com/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Promoter: Villains Sportsland\nLocation: Villains Sportsland\nRegistration / Info: https://villainssportsland.com/events\n\nDay 3 of 3 (VSL XXVII). Gates 10AM\, drivers meeting 10AM\, full course until 3PM (subject to attendance). Manually added by the site owner.
