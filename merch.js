@@ -1,6 +1,6 @@
 (function () {
   var D = "driftwest-shop.fourthwall.com";
-  var V = "32";
+  var V = "33";
   // cat: hoodies | tees | stickers — drives the filter pills.
   // imgs: [back, front] renders a swipe carousel, back first.
   // img: single front-only photo.
@@ -23,7 +23,8 @@
     { cat: "stickers", name: "E46 Sticker", slug: "e46-sticker", price: 5.0, img: "assets/merch/sticker-e46.png" },
     { cat: "stickers", name: "IS300 Sticker", slug: "is300-sticker", price: 5.0, img: "assets/merch/sticker-is300.png" },
     { cat: "stickers", name: "Miata Sticker", slug: "miata-sticker", price: 5.0, img: "assets/merch/sticker-miata.png" },
-    { cat: "stickers", name: "E92 Sticker", slug: "e92-sticker", price: 5.0, img: "assets/merch/sticker-e92.png" }
+    { cat: "stickers", name: "E92 Sticker", slug: "e92-sticker", price: 5.0, img: "assets/merch/sticker-e92.png" },
+    { cat: "stickers", name: "DriftWest Hero Logo Sticker", slug: "driftwest-hero-logo-sticker", price: 5.0, img: "assets/merch/sticker-hero-logo.png" }
   ];
 
   function art(x) {
