@@ -5,14 +5,14 @@
   // imgs: [back, front] renders a swipe carousel, back first.
   // img: single front-only photo.
   var P = [
-    { cat: "hoodies", name: "More Seat Time Hoodie (Black w/ Chrome Balloon)", slug: "more-seat-time-hoodie-black-w-chrome-balloon-2", price: 48.0, imgs: ["assets/merch/hoodie-mst-chrome-back.jpg", "assets/merch/hoodie-mst-chrome-front.jpg"] },
-    { cat: "hoodies", name: "More Seat Time Hoodie (Black w/ White Balloon)", slug: "more-seat-time-hoodie-black-w-white-balloon-2", price: 48.0, imgs: ["assets/merch/hoodie-mst-white-back.jpg", "assets/merch/hoodie-mst-white-front.jpg"] },
-    { cat: "hoodies", name: "DW Hoodie (White w/ Red)", slug: "dw-hoodie-white-w-red-2", price: 48.0, imgs: ["assets/merch/hoodie-dw-white-red-back.jpg", "assets/merch/hoodie-dw-white-red-front.jpg"] },
-    { cat: "tees", name: "More Seat Time Premium Black Oversized Tee", slug: "more-seat-time-premium-black-oversized-tee", price: 36.0, imgs: ["assets/merch/tee-mst-oversized-back.jpg", "assets/merch/tee-mst-oversized-front.jpg"], note: "True oversized fit — runs about a size large. Between sizes or want a cleaner fit? Size down. Settles in after the first wash." },
-    { cat: "tees", name: "More Seat Time (Black w/ Chrome Balloon)", slug: "more-seat-time-black-w-chrome-balloon", price: 30.0, imgs: ["assets/merch/tee-mst-chrome-back.jpg", "assets/merch/tee-mst-chrome-front.jpg"] },
-    { cat: "tees", name: "DW Pocket Tee (Black w/ red)", slug: "dw-pocket-tee-black-w-red", price: 30.0, img: "assets/merch/tee-dw-pocket.jpg" },
-    { cat: "tees", name: "DRIFTWEST Chrome Premium Tee (White)", slug: "driftwest-chrome-premium-tee-white", price: 30.0, img: "assets/merch/tee-chrome-white.jpg" },
-    { cat: "tees", name: "DW Tee (White w/ Red)", slug: "dw-tee-white-w-red", price: 28.0, imgs: ["assets/merch/tee-dw-white-red-back.jpg", "assets/merch/tee-dw-white-red-front.jpg"] },
+    { cat: "hoodies", name: "More Seat Time Hoodie (Black w/ Chrome Balloon)", slug: "more-seat-time-hoodie-black-w-chrome-balloon-2", price: 48.0, imgs: ["assets/merch/hoodie-mst-chrome-back.jpg?v=34", "assets/merch/hoodie-mst-chrome-front.jpg?v=34"] },
+    { cat: "hoodies", name: "More Seat Time Hoodie (Black w/ White Balloon)", slug: "more-seat-time-hoodie-black-w-white-balloon-2", price: 48.0, imgs: ["assets/merch/hoodie-mst-white-back.jpg?v=34", "assets/merch/hoodie-mst-white-front.jpg?v=34"] },
+    { cat: "hoodies", name: "DW Hoodie (White w/ Red)", slug: "dw-hoodie-white-w-red-2", price: 48.0, imgs: ["assets/merch/hoodie-dw-white-red-back.jpg?v=34", "assets/merch/hoodie-dw-white-red-front.jpg?v=34"] },
+    { cat: "tees", name: "More Seat Time Premium Black Oversized Tee", slug: "more-seat-time-premium-black-oversized-tee", price: 36.0, imgs: ["assets/merch/tee-mst-oversized-back.jpg?v=34", "assets/merch/tee-mst-oversized-front.jpg?v=34"], note: "True oversized fit — runs about a size large. Between sizes or want a cleaner fit? Size down. Settles in after the first wash." },
+    { cat: "tees", name: "More Seat Time (Black w/ Chrome Balloon)", slug: "more-seat-time-black-w-chrome-balloon", price: 30.0, imgs: ["assets/merch/tee-mst-chrome-back.jpg?v=34", "assets/merch/tee-mst-chrome-front.jpg?v=34"] },
+    { cat: "tees", name: "DW Pocket Tee (Black w/ red)", slug: "dw-pocket-tee-black-w-red", price: 30.0, img: "assets/merch/tee-dw-pocket.jpg?v=34" },
+    { cat: "tees", name: "DRIFTWEST Chrome Premium Tee (White)", slug: "driftwest-chrome-premium-tee-white", price: 30.0, img: "assets/merch/tee-chrome-white.jpg?v=34" },
+    { cat: "tees", name: "DW Tee (White w/ Red)", slug: "dw-tee-white-w-red", price: 28.0, imgs: ["assets/merch/tee-dw-white-red-back.jpg?v=34", "assets/merch/tee-dw-white-red-front.jpg?v=34"] },
     { cat: "stickers", name: "DW That Was Sick Sticker", slug: "dw-that-was-sick-sticker", price: 5.0, img: "assets/merch/sticker-dw-that-was-sick.png" },
     { cat: "stickers", name: "240SX Sticker", slug: "240sx-sticker", price: 5.0, img: "assets/merch/sticker-240sx.png" },
     { cat: "stickers", name: "E36 Sticker", slug: "e36-sticker", price: 5.0, img: "assets/merch/sticker-e36.png" },
