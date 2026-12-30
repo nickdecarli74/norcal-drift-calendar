@@ -1,28 +1,29 @@
 (function () {
   var D = "driftwest-shop.fourthwall.com";
-  var V = "31";
+  var V = "32";
+  // cat: hoodies | tees | stickers — drives the filter pills.
   // imgs: [back, front] renders a swipe carousel, back first.
   // img: single front-only photo.
   var P = [
-    { name: "More Seat Time Hoodie (Black w/ Chrome Balloon)", slug: "more-seat-time-hoodie-black-w-chrome-balloon-2", price: 48.0, imgs: ["assets/merch/hoodie-mst-chrome-back.jpg", "assets/merch/hoodie-mst-chrome-front.jpg"] },
-    { name: "More Seat Time Hoodie (Black w/ White Balloon)", slug: "more-seat-time-hoodie-black-w-white-balloon-2", price: 48.0, imgs: ["assets/merch/hoodie-mst-white-back.jpg", "assets/merch/hoodie-mst-white-front.jpg"] },
-    { name: "DW Hoodie (White w/ Red)", slug: "dw-hoodie-white-w-red-2", price: 48.0, imgs: ["assets/merch/hoodie-dw-white-red-back.jpg", "assets/merch/hoodie-dw-white-red-front.jpg"] },
-    { name: "More Seat Time Premium Black Oversized Tee", slug: "more-seat-time-premium-black-oversized-tee", price: 36.0, imgs: ["assets/merch/tee-mst-oversized-back.jpg", "assets/merch/tee-mst-oversized-front.jpg"], note: "True oversized fit — runs about a size large. Between sizes or want a cleaner fit? Size down. Settles in after the first wash." },
-    { name: "More Seat Time (Black w/ Chrome Balloon)", slug: "more-seat-time-black-w-chrome-balloon", price: 30.0, imgs: ["assets/merch/tee-mst-chrome-back.jpg", "assets/merch/tee-mst-chrome-front.jpg"] },
-    { name: "DW Pocket Tee (Black w/ red)", slug: "dw-pocket-tee-black-w-red", price: 30.0, img: "assets/merch/tee-dw-pocket.jpg" },
-    { name: "DRIFTWEST Chrome Premium Tee (White)", slug: "driftwest-chrome-premium-tee-white", price: 30.0, img: "assets/merch/tee-chrome-white.jpg" },
-    { name: "DW Tee (White w/ Red)", slug: "dw-tee-white-w-red", price: 28.0, imgs: ["assets/merch/tee-dw-white-red-back.jpg", "assets/merch/tee-dw-white-red-front.jpg"] },
-    { name: "DW That Was Sick Sticker", slug: "dw-that-was-sick-sticker", price: 5.0, img: "assets/merch/sticker-dw-that-was-sick.png" },
-    { name: "240SX Sticker", slug: "240sx-sticker", price: 5.0, img: "assets/merch/sticker-240sx.png" },
-    { name: "E36 Sticker", slug: "e36-sticker", price: 5.0, img: "assets/merch/sticker-e36.png" },
-    { name: "350Z Sticker (Black)", slug: "350z-sticker-black", price: 5.0, img: "assets/merch/sticker-350z-black.png" },
-    { name: "350Z Sticker (Silver)", slug: "350z-sticker-silver", price: 5.0, img: "assets/merch/sticker-350z.png" },
-    { name: "G35 Sticker", slug: "g35-sticker", price: 5.0, img: "assets/merch/sticker-g35.png" },
-    { name: "E90 Sticker", slug: "e90-sticker", price: 5.0, img: "assets/merch/sticker-e90.png" },
-    { name: "E46 Sticker", slug: "e46-sticker", price: 5.0, img: "assets/merch/sticker-e46.png" },
-    { name: "IS300 Sticker", slug: "is300-sticker", price: 5.0, img: "assets/merch/sticker-is300.png" },
-    { name: "Miata Sticker", slug: "miata-sticker", price: 5.0, img: "assets/merch/sticker-miata.png" },
-    { name: "E92 Sticker", slug: "e92-sticker", price: 5.0, img: "assets/merch/sticker-e92.png" }
+    { cat: "hoodies", name: "More Seat Time Hoodie (Black w/ Chrome Balloon)", slug: "more-seat-time-hoodie-black-w-chrome-balloon-2", price: 48.0, imgs: ["assets/merch/hoodie-mst-chrome-back.jpg", "assets/merch/hoodie-mst-chrome-front.jpg"] },
+    { cat: "hoodies", name: "More Seat Time Hoodie (Black w/ White Balloon)", slug: "more-seat-time-hoodie-black-w-white-balloon-2", price: 48.0, imgs: ["assets/merch/hoodie-mst-white-back.jpg", "assets/merch/hoodie-mst-white-front.jpg"] },
+    { cat: "hoodies", name: "DW Hoodie (White w/ Red)", slug: "dw-hoodie-white-w-red-2", price: 48.0, imgs: ["assets/merch/hoodie-dw-white-red-back.jpg", "assets/merch/hoodie-dw-white-red-front.jpg"] },
+    { cat: "tees", name: "More Seat Time Premium Black Oversized Tee", slug: "more-seat-time-premium-black-oversized-tee", price: 36.0, imgs: ["assets/merch/tee-mst-oversized-back.jpg", "assets/merch/tee-mst-oversized-front.jpg"], note: "True oversized fit — runs about a size large. Between sizes or want a cleaner fit? Size down. Settles in after the first wash." },
+    { cat: "tees", name: "More Seat Time (Black w/ Chrome Balloon)", slug: "more-seat-time-black-w-chrome-balloon", price: 30.0, imgs: ["assets/merch/tee-mst-chrome-back.jpg", "assets/merch/tee-mst-chrome-front.jpg"] },
+    { cat: "tees", name: "DW Pocket Tee (Black w/ red)", slug: "dw-pocket-tee-black-w-red", price: 30.0, img: "assets/merch/tee-dw-pocket.jpg" },
+    { cat: "tees", name: "DRIFTWEST Chrome Premium Tee (White)", slug: "driftwest-chrome-premium-tee-white", price: 30.0, img: "assets/merch/tee-chrome-white.jpg" },
+    { cat: "tees", name: "DW Tee (White w/ Red)", slug: "dw-tee-white-w-red", price: 28.0, imgs: ["assets/merch/tee-dw-white-red-back.jpg", "assets/merch/tee-dw-white-red-front.jpg"] },
+    { cat: "stickers", name: "DW That Was Sick Sticker", slug: "dw-that-was-sick-sticker", price: 5.0, img: "assets/merch/sticker-dw-that-was-sick.png" },
+    { cat: "stickers", name: "240SX Sticker", slug: "240sx-sticker", price: 5.0, img: "assets/merch/sticker-240sx.png" },
+    { cat: "stickers", name: "E36 Sticker", slug: "e36-sticker", price: 5.0, img: "assets/merch/sticker-e36.png" },
+    { cat: "stickers", name: "350Z Sticker (Black)", slug: "350z-sticker-black", price: 5.0, img: "assets/merch/sticker-350z-black.png" },
+    { cat: "stickers", name: "350Z Sticker (Silver)", slug: "350z-sticker-silver", price: 5.0, img: "assets/merch/sticker-350z.png" },
+    { cat: "stickers", name: "G35 Sticker", slug: "g35-sticker", price: 5.0, img: "assets/merch/sticker-g35.png" },
+    { cat: "stickers", name: "E90 Sticker", slug: "e90-sticker", price: 5.0, img: "assets/merch/sticker-e90.png" },
+    { cat: "stickers", name: "E46 Sticker", slug: "e46-sticker", price: 5.0, img: "assets/merch/sticker-e46.png" },
+    { cat: "stickers", name: "IS300 Sticker", slug: "is300-sticker", price: 5.0, img: "assets/merch/sticker-is300.png" },
+    { cat: "stickers", name: "Miata Sticker", slug: "miata-sticker", price: 5.0, img: "assets/merch/sticker-miata.png" },
+    { cat: "stickers", name: "E92 Sticker", slug: "e92-sticker", price: 5.0, img: "assets/merch/sticker-e92.png" }
   ];
 
   function art(x) {
@@ -52,13 +53,46 @@
   var el = document.getElementById("merch-products");
   el.innerHTML = '<div class="merch-grid">' + P.map(function (x) {
     var url = "https://" + D + "/products/" + x.slug;
-    return '<article class="merch-card">' + art(x) +
+    return '<article class="merch-card" data-cat="' + x.cat + '">' + art(x) +
       '<a class="merch-card-body" href="' + url + '">' +
       '<span class="merch-card-name">' + x.name + "</span>" +
       '<span class="merch-card-meta">$' + x.price.toFixed(2) + "</span>" +
       (x.note ? '<span class="merch-card-fit">' + x.note + "</span>" : "") +
       '<span class="merch-soon">BUY</span></a></article>';
   }).join("") + '</div><div class="merch-note">Checkout via Fourthwall.</div>';
+
+
+  // Category filter pills: All / Hoodies / Tees / Stickers.
+  var pills = document.querySelectorAll("[data-filter]");
+  var cards = el.querySelectorAll(".merch-card");
+  // Pill counts come from the product data, so new pieces stay correct.
+  Array.prototype.forEach.call(pills, function (p) {
+    var cat = p.getAttribute("data-filter");
+    var n = cat === "all" ? P.length : P.filter(function (x) { return x.cat === cat; }).length;
+    var badge = p.querySelector(".merch-pill-count");
+    if (badge) badge.textContent = n;
+  });
+  function setFilter(cat) {
+    Array.prototype.forEach.call(pills, function (p) {
+      var on = p.getAttribute("data-filter") === cat;
+      p.classList.toggle("is-active", on);
+      p.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    Array.prototype.forEach.call(cards, function (c) {
+      c.hidden = cat !== "all" && c.getAttribute("data-cat") !== cat;
+    });
+  }
+  Array.prototype.forEach.call(pills, function (p) {
+    p.addEventListener("click", function () {
+      var cat = p.getAttribute("data-filter");
+      setFilter(cat);
+      if (history.replaceState) {
+        history.replaceState(null, "", cat === "all" ? location.pathname : "#" + cat);
+      }
+    });
+  });
+  var startCat = (location.hash || "").replace("#", "");
+  if (["hoodies", "tees", "stickers"].indexOf(startCat) !== -1) setFilter(startCat);
 
   // Carousel behavior: swipe, arrows, dots. A drag/swipe never navigates;
   // a clean tap on the photo still opens the Fourthwall product.
