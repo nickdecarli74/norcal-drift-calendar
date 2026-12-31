@@ -11,9 +11,9 @@
     { cat: "tees", name: "More Seat Time Premium Black Oversized Tee", slug: "more-seat-time-premium-black-oversized-tee", price: 36.0, imgs: ["assets/merch/tee-mst-oversized-back.jpg?v=36", "assets/merch/tee-mst-oversized-front.jpg?v=36"], note: "True oversized fit — runs about a size large. Between sizes or want a cleaner fit? Size down. Settles in after the first wash." },
     { cat: "tees", name: "More Seat Time (Black w/ Chrome Balloon)", slug: "more-seat-time-black-w-chrome-balloon", price: 30.0, imgs: ["assets/merch/tee-mst-chrome-back.jpg?v=36", "assets/merch/tee-mst-chrome-front.jpg?v=36"] },
     { cat: "tees", name: "DW Pocket Tee (Black w/ red)", slug: "dw-pocket-tee-black-w-red", price: 30.0, img: "assets/merch/tee-dw-pocket.jpg?v=36" },
-    { cat: "tees", name: "DRIFTWEST Chrome Premium Oversized Tee (White)", slug: "driftwest-chrome-premium-tee-white", price: 30.0, img: "assets/merch/tee-chrome-white.jpg?v=36", note: "True oversized fit — runs about a size large. Between sizes or want a cleaner fit? Size down. Settles in after the first wash." },
+    { cat: "tees", name: "Chrome Premium Oversized Tee (White)", slug: "driftwest-chrome-premium-tee-white", price: 30.0, img: "assets/merch/tee-chrome-white.jpg?v=36", note: "True oversized fit — runs about a size large. Between sizes or want a cleaner fit? Size down. Settles in after the first wash." },
     { cat: "tees", name: "DW Tee (White w/ Red)", slug: "dw-tee-white-w-red", price: 28.0, imgs: ["assets/merch/tee-dw-white-red-back.jpg?v=36", "assets/merch/tee-dw-white-red-front.jpg?v=36"] },
-    { cat: "stickers", name: "DW That Was Sick Sticker", slug: "dw-that-was-sick-sticker", price: 5.0, img: "assets/merch/sticker-dw-that-was-sick.png" },
+    { cat: "stickers", name: "That Was Sick Sticker", slug: "dw-that-was-sick-sticker", price: 5.0, img: "assets/merch/sticker-dw-that-was-sick.png" },
     { cat: "stickers", name: "240SX Sticker", slug: "240sx-sticker", price: 5.0, img: "assets/merch/sticker-240sx.png" },
     { cat: "stickers", name: "E36 Sticker", slug: "e36-sticker", price: 5.0, img: "assets/merch/sticker-e36.png" },
     { cat: "stickers", name: "350Z Sticker (Black)", slug: "350z-sticker-black", price: 5.0, img: "assets/merch/sticker-350z-black.png" },
@@ -24,7 +24,7 @@
     { cat: "stickers", name: "IS300 Sticker", slug: "is300-sticker", price: 5.0, img: "assets/merch/sticker-is300.png" },
     { cat: "stickers", name: "Miata Sticker", slug: "miata-sticker", price: 5.0, img: "assets/merch/sticker-miata.png" },
     { cat: "stickers", name: "E92 Sticker", slug: "e92-sticker", price: 5.0, img: "assets/merch/sticker-e92.png" },
-    { cat: "stickers", name: "DriftWest Hero Logo Sticker", slug: "driftwest-hero-logo-sticker", price: 5.0, img: "assets/merch/sticker-hero-logo.png" }
+    { cat: "stickers", name: "Hero Logo Sticker", slug: "driftwest-hero-logo-sticker", price: 5.0, img: "assets/merch/sticker-hero-logo.png" }
   ];
 
   function art(x) {
