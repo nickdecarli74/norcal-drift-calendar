@@ -119,6 +119,15 @@ UID:vdc-2026-09-26@driftwestnet.com
 URL:https://www.valleydriftclub.com/
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Promoter: @auhsojhtims\nLocation: Reno Fernley Raceway\nRegistration / Info: https://www.instagram.com/auhsojhtims/\n\nDay 2 of 2. Ben's Birthday Bash at Reno Fernley Raceway\, Fernley\, NV - birthday weekend for @bensilva6.6 during the track's March 20-21 drift weekend\, announced by @auhsojhtims. Hours TBD / not yet confirmed.
+DTEND:20270321T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20270321T090000Z
+SUMMARY:@auhsojhtims - Ben's Birthday Bash
+UID:bbb-2027-03-21@driftwestnet.com
+URL:https://www.instagram.com/auhsojhtims/
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Promoter: Drift Central\nLocation: Salinas Municipal Airport\nRegistration / Info: https://driftcentral.com/registration\n\nAuto-imported from Drift Central schedule.
 DTEND:20260308T170000Z
 LOCATION:Salinas Municipal Airport
@@ -783,6 +792,15 @@ DTSTART:20270327T080000Z
 SUMMARY:BlackDudes Drift - #BlackDudes DRIFT
 UID:av-2027-03-27@driftwestnet.com
 URL:https://www.instagram.com/jah_milli/
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Promoter: @auhsojhtims\nLocation: Reno Fernley Raceway\nRegistration / Info: https://www.instagram.com/auhsojhtims/\n\nDay 1 of 2. Ben's Birthday Bash at Reno Fernley Raceway\, Fernley\, NV - birthday weekend for @bensilva6.6 during the track's March 20-21 drift weekend\, announced by @auhsojhtims. Hours TBD / not yet confirmed.
+DTEND:20270320T170000Z
+LOCATION:Reno Fernley Raceway
+DTSTART:20270320T090000Z
+SUMMARY:@auhsojhtims - Ben's Birthday Bash
+UID:bbb-2027-03-20@driftwestnet.com
+URL:https://www.instagram.com/auhsojhtims/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Promoter: GRIDLIFE\nLocation: Thunderhill Raceway Park\nRegistration / Info: \n\nFeaturing the WRL 25 Hours of Thunderhill. Kicks off the 2027 GRIDLIFE season — full weekend of racing\, time attack\, drifting and community. Hours TBD. Announced by @gridlifeofficial.
