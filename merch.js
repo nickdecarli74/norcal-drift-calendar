@@ -1,6 +1,6 @@
 (function () {
   var D = "driftwest-shop.fourthwall.com";
-  var V = "42";
+  var V = "43";
   // cat: hoodies | tees | stickers — drives the filter pills.
   // imgs: [back, front] renders a swipe carousel, back first.
   // img: single front-only photo.
@@ -10,7 +10,7 @@
     { cat: "hoodies", name: "DW Hoodie (White w/ Red)", slug: "dw-hoodie-white-w-red-2", price: 48.0, imgs: ["assets/merch/hoodie-dw-white-red-back.jpg", "assets/merch/hoodie-dw-white-red-front.jpg"] },
     { cat: "tees", name: "More Seat Time Premium Black Oversized Tee", slug: "more-seat-time-premium-black-oversized-tee", price: 36.0, imgs: ["assets/merch/tee-mst-oversized-back.jpg", "assets/merch/tee-mst-oversized-front.jpg"], note: "True oversized fit — runs about a size large. Between sizes or want a cleaner fit? Size down. Settles in after the first wash." },
     { cat: "tees", name: "More Seat Time (Black w/ Chrome Balloon)", slug: "more-seat-time-black-w-chrome-balloon", price: 30.0, imgs: ["assets/merch/tee-mst-chrome-back.jpg", "assets/merch/tee-mst-chrome-front.jpg"] },
-    { cat: "tees", name: "DW Pocket Tee (Black w/ red)", slug: "dw-pocket-tee-black-w-red", price: 30.0, img: "assets/merch/tee-dw-pocket.jpg" },
+    { cat: "tees", name: "DW Pocket Tee (Black w/ red)", slug: "dw-pocket-tee-black-w-red", price: 30.0, imgs: ["assets/merch/tee-dw-pocket-back.jpg", "assets/merch/tee-dw-pocket.jpg"] },
     { cat: "tees", name: "Chrome Premium Oversized Tee (White)", slug: "driftwest-chrome-premium-tee-white", price: 30.0, img: "assets/merch/tee-chrome-white.jpg", note: "True oversized fit — runs about a size large. Between sizes or want a cleaner fit? Size down. Settles in after the first wash." },
     { cat: "tees", name: "DW Tee (White w/ Red)", slug: "dw-tee-white-w-red", price: 28.0, imgs: ["assets/merch/tee-dw-white-red-back.jpg", "assets/merch/tee-dw-white-red-front.jpg"] },
     { cat: "stickers", name: "That Was Sick Sticker", slug: "dw-that-was-sick-sticker", price: 5.0, img: "assets/merch/sticker-dw-that-was-sick.png" },
