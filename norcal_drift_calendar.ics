@@ -551,11 +551,11 @@ UID:rfr-2026-10-24@driftwestnet.com
 URL:https://renofernleyraceway.com/
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Mayhem Motor Club x UDC\nLocation: Main Track\nRegistration / Info: https://udc.news/\n\nUDC presents Mayhem Motor Club Drift Into The New Year. Day 2 of 3 at Apple Valley Speedway\, 20455 Central Rd. Open Track\, Ride Alongs and 265 Practice\, 10am-9pm. Driver and media applications at udc.news.
+DESCRIPTION:Promoter: Mayhem Motor Club\nLocation: Apple Valley Speedway\nRegistration / Info: https://udc.news/\n\nUDC presents Mayhem Motor Club Drift Into The New Year. Day 2 of 3 at Apple Valley Speedway\, 20455 Central Rd. Open Track\, Ride Alongs and 265 Practice\, 10am-9pm. Driver and media applications at udc.news.
 DTEND:20270101T210000Z
-LOCATION:Main Track
+LOCATION:Apple Valley Speedway
 DTSTART:20270101T100000Z
-SUMMARY:Mayhem Motor Club x UDC - Hayden's Birthday / New Years Bash - Day 2
+SUMMARY:Mayhem Motor Club - New Year's Bash - Day 2
 UID:av-2027-01-01@driftwestnet.com
 URL:https://udc.news/
 END:VEVENT
@@ -1557,11 +1557,11 @@ UID:fifo-2026-09-18@driftwestnet.com
 URL:https://fastinfastouttrackdays.com/pages/upcoming-events
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Mayhem Motor Club x UDC\nLocation: Main Track\nRegistration / Info: https://udc.news/\n\nUDC presents Mayhem Motor Club Drift Into The New Year. Day 3 of 3 at Apple Valley Speedway\, 20455 Central Rd. Open Track\, Ride Alongs and 265 Main Event\, 10am-9pm. Driver and media applications at udc.news.
+DESCRIPTION:Promoter: Mayhem Motor Club\nLocation: Apple Valley Speedway\nRegistration / Info: https://udc.news/\n\nUDC presents Mayhem Motor Club Drift Into The New Year. Day 3 of 3 at Apple Valley Speedway\, 20455 Central Rd. Open Track\, Ride Alongs and 265 Main Event\, 10am-9pm. Driver and media applications at udc.news.
 DTEND:20270102T210000Z
-LOCATION:Main Track
+LOCATION:Apple Valley Speedway
 DTSTART:20270102T100000Z
-SUMMARY:Mayhem Motor Club x UDC - Hayden's Birthday / New Years Bash - Day 3
+SUMMARY:Mayhem Motor Club - New Year's Bash - Day 3
 UID:av-2027-01-02@driftwestnet.com
 URL:https://udc.news/
 END:VEVENT
@@ -1584,11 +1584,11 @@ UID:ddsl-2026-08-15@driftwestnet.com
 URL:https://www.desertdriftstreetleague.com
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Promoter: Mayhem Motor Club x UDC\nLocation: Main Track\nRegistration / Info: https://udc.news/\n\nUDC presents Mayhem Motor Club Drift Into The New Year. Day 1 of 3 at Apple Valley Speedway\, 20455 Central Rd. Open Track and Ride Alongs 2pm-2am. Driver and media applications at udc.news.
+DESCRIPTION:Promoter: Mayhem Motor Club\nLocation: Apple Valley Speedway\nRegistration / Info: https://udc.news/\n\nUDC presents Mayhem Motor Club Drift Into The New Year. Day 1 of 3 at Apple Valley Speedway\, 20455 Central Rd. Open Track and Ride Alongs 2pm-2am. Driver and media applications at udc.news.
 DTEND:20270101T020000Z
-LOCATION:Main Track
+LOCATION:Apple Valley Speedway
 DTSTART:20261231T140000Z
-SUMMARY:Mayhem Motor Club x UDC - Hayden's Birthday / New Years Bash
+SUMMARY:Mayhem Motor Club - New Year's Bash
 UID:av-2026-12-31@driftwestnet.com
 URL:https://udc.news/
 END:VEVENT

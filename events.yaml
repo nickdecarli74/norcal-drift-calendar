@@ -1574,12 +1574,12 @@ events:
     through Driftables, link in @spirit.peaks.raceway bio.
 - id: av-2026-12-31
   addedAt: '2026-07-31T15:20:00+00:00'
-  title: Hayden's Birthday / New Years Bash
-  promoter: Mayhem Motor Club x UDC
+  title: New Year's Bash
+  promoter: Mayhem Motor Club
   start: 2026-12-31 14:00
   end: 2027-01-01 02:00
   locked: true
-  location: Main Track
+  location: Apple Valley Speedway
   url: https://udc.news/
   registerUrl: https://udc.news/
   notes: UDC presents Mayhem Motor Club Drift Into The New Year. Day 1 of 3 at Apple
@@ -1587,12 +1587,12 @@ events:
     and media applications at udc.news.
 - id: av-2027-01-01
   addedAt: '2026-07-31T15:25:00+00:00'
-  title: Hayden's Birthday / New Years Bash - Day 2
-  promoter: Mayhem Motor Club x UDC
+  title: New Year's Bash - Day 2
+  promoter: Mayhem Motor Club
   start: 2027-01-01 10:00
   end: 2027-01-01 21:00
   locked: true
-  location: Main Track
+  location: Apple Valley Speedway
   url: https://udc.news/
   registerUrl: https://udc.news/
   notes: UDC presents Mayhem Motor Club Drift Into The New Year. Day 2 of 3 at Apple
@@ -1600,12 +1600,12 @@ events:
     Driver and media applications at udc.news.
 - id: av-2027-01-02
   addedAt: '2026-12-10T01:47:38+00:00'
-  title: Hayden's Birthday / New Years Bash - Day 3
-  promoter: Mayhem Motor Club x UDC
+  title: New Year's Bash - Day 3
+  promoter: Mayhem Motor Club
   start: 2027-01-02 10:00
   end: 2027-01-02 21:00
   locked: true
-  location: Main Track
+  location: Apple Valley Speedway
   url: https://udc.news/
   registerUrl: https://udc.news/
   notes: UDC presents Mayhem Motor Club Drift Into The New Year. Day 3 of 3 at Apple
