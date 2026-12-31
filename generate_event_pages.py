@@ -375,8 +375,8 @@ def event_page_html(group, submissions, style_v):
   <meta name="twitter:description" content="{esc(meta_desc)}">
   <meta name="twitter:image" content="{OG_IMAGE}">
 
-  <link rel="icon" type="image/png" href="/assets/favicon.png?v=2">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="/assets/favicon.png?v=3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=3">
   <meta name="apple-mobile-web-app-title" content="DriftWest">
 
   <link rel="stylesheet" href="/style.css?v={style_v}">
