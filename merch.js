@@ -1,6 +1,6 @@
 (function () {
   var D = "driftwest-shop.fourthwall.com";
-  var V = "43";
+  var V = "44";
   // cat: hoodies | tees | stickers — drives the filter pills.
   // imgs: [back, front] renders a swipe carousel, back first.
   // img: single front-only photo.
