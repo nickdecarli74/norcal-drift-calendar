@@ -1031,5 +1031,17 @@
         "addedAt": "2026-12-28T17:33:52.000Z"
       }
     ]
+  },
+  {
+    "eventId": "av-2026-12-12",
+    "submissions": [
+      {
+        "name": "A Friend",
+        "role": "both",
+        "url": "https://drive.google.com/drive/folders/1PtQqTxEevqqWwPpuqbGq7UqN88pT-aN0",
+        "instagram": "i_am_afriendofafriend",
+        "addedAt": "2027-01-02T00:29:03.614Z"
+      }
+    ]
   }
 ]
